@@ -7,14 +7,16 @@
 
 /**
  *  A second Progenitor's Essence fused into the Warden's Conflict Essence.
- *  Each fusion transforms Inferno Cleave.
+ *  Each fusion transforms Inferno Cleave into one of its Tier III hybrids.
+ *  The enum values keep their original names so existing assets and Blueprints
+ *  still load; the names players see follow the design bible's canon.
  */
 UENUM(BlueprintType)
 enum class EEssenceFusion : uint8
 {
 	None		UMETA(DisplayName = "Pure Conflict"),
-	Umbral		UMETA(DisplayName = "Umbral (Conflict + Shadow)"),
-	Blood		UMETA(DisplayName = "Blood (Conflict + Vitality)"),
+	Umbral		UMETA(DisplayName = "Bloodshade (Conflict + Shadow)"),
+	Blood		UMETA(DisplayName = "Bloodbloom (Conflict + Vital)"),
 };
 
 namespace AetherionEssence
@@ -24,8 +26,8 @@ namespace AetherionEssence
 	{
 		switch (Fusion)
 		{
-		case EEssenceFusion::Umbral: return TEXT("UMBRAL CLEAVE");
-		case EEssenceFusion::Blood: return TEXT("BLOOD CLEAVE");
+		case EEssenceFusion::Umbral: return TEXT("BLOODSHADE CLEAVE");
+		case EEssenceFusion::Blood: return TEXT("BLOODBLOOM CLEAVE");
 		default: return TEXT("INFERNO CLEAVE");
 		}
 	}
@@ -36,7 +38,7 @@ namespace AetherionEssence
 		switch (Fusion)
 		{
 		case EEssenceFusion::Umbral: return TEXT("SHADOW ESSENCE (VORYNTH)");
-		case EEssenceFusion::Blood: return TEXT("VITALITY ESSENCE (ERYTHRA)");
+		case EEssenceFusion::Blood: return TEXT("VITAL ESSENCE (ERYTHRA)");
 		default: return TEXT("CONFLICT ESSENCE (SERRATH)");
 		}
 	}

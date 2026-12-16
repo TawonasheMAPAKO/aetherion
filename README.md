@@ -8,7 +8,7 @@ A solo action-RPG prototype in **Unreal Engine 5 (C++)**, set in a mythological 
 
 ## The full project
 
-- **Combat (the Shard Warden):** a four-hit staff combo with press-to-chain timing, hit-stop and camera shake. **Essence** energy powers **Inferno Cleave**, a three-stage chained attack ending in a ground slam and ring of fire. Also includes Essence hybridization, dodge with invincibility frames, lock-on and a custom HUD.
+- **Combat (the Shard Warden):** a four-hit staff combo with press-to-chain timing, hit-stop and camera shake. **Essence** energy powers **Inferno Cleave**, a three-stage chained attack ending in a ground slam and ring of fire. Fusing a second Progenitor's Essence at a **Divine Crucible** turns it into one of its hybrids: **Bloodshade Cleave** (Conflict + Shadow) or **Bloodbloom Cleave** (Conflict + Vital). Also includes dodge with invincibility frames, lock-on and a custom HUD.
 - **Adaptive enemies (the Cult of the Flux):** enemies profile how the player fights and adjust their tactics. There's also a two-phase boss with poise and stagger that learns within a fight. *(Private.)*
 - **World:** Serrath's Scar is built from Python-generated terrain, with a world director for day and night, weather, eruptions and lava bombs. *(Private.)*
 - **Pipeline:** Unreal Python editor scripts that build levels, materials, montages and lighting, plus assets modelled in Blender and Poly Haven (CC0) photoscans regraded to the region's palette.
@@ -17,7 +17,14 @@ A solo action-RPG prototype in **Unreal Engine 5 (C++)**, set in a mythological 
 
 | Path | What it is |
 |---|---|
-| `Source/Aetherion/Warden/` | The player character: combo system, Essence component, Inferno Cleave, Divine Crucible, HUD |
+| `Source/Aetherion/Warden/WardenCharacter.*` | The player character: combo system, Inferno Cleave and its hybrids, dodge, lock-on |
+| `Source/Aetherion/Warden/EssenceComponent.*` | The Essence energy pool that powers Inferno Cleave |
+| `Source/Aetherion/Warden/ProgenitorEssence.h` | The Essence fusions and the hybrid Cleave each one produces |
+| `Source/Aetherion/Warden/EssenceCore.*` | Essence cores dropped by fallen enemies, which attune the Warden to a fusion |
+| `Source/Aetherion/Warden/DivineCrucible.*` | The forge where the Warden switches between attuned fusions |
+| `Source/Aetherion/Warden/CleaveEffect.*`, `CleaveTiming.h` | The Cleave's fire arc effect and its timing grades |
+| `Source/Aetherion/Warden/EmberField.*` | Drifting embers for the Scar's atmosphere |
+| `Source/Aetherion/Warden/WardenHUD.*` | The custom HUD |
 | `Scripts/setup_hero.py` | Editor script that builds the Cleave animation montages for the hero |
 | `Scripts/setup_scar_look.py` | The region's lighting, fog, post-process and rock material setup |
 | `Scripts/tune_scar_lighting.py` | The fix described below |

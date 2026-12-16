@@ -260,31 +260,31 @@ protected:
 	UPROPERTY(EditAnywhere, Category="World", meta=(Units="cm"))
 	float VoidDeathZ = -15000.0f;
 
-	/** Umbral: extra Essence each Cleave costs */
-	UPROPERTY(EditAnywhere, Category="Fusion|Umbral", meta=(ClampMin=0))
+	/** Bloodshade: extra Essence each Cleave costs */
+	UPROPERTY(EditAnywhere, Category="Fusion|Bloodshade", meta=(ClampMin=0))
 	float UmbralCostBonus = 5.0f;
 
-	/** Umbral: the stage III rift drags enemies in from this far */
-	UPROPERTY(EditAnywhere, Category="Fusion|Umbral", meta=(Units="cm"))
+	/** Bloodshade: the stage III rift drags enemies in from this far */
+	UPROPERTY(EditAnywhere, Category="Fusion|Bloodshade", meta=(Units="cm"))
 	float UmbralPullRadius = 750.0f;
 
-	UPROPERTY(EditAnywhere, Category="Fusion|Umbral", meta=(Units="cm/s"))
+	UPROPERTY(EditAnywhere, Category="Fusion|Bloodshade", meta=(Units="cm/s"))
 	float UmbralPullStrength = 1100.0f;
 
-	/** Umbral: a Perfect Cleave hides you from the Cult this long */
-	UPROPERTY(EditAnywhere, Category="Fusion|Umbral", meta=(Units="s"))
+	/** Bloodshade: a Perfect Cleave hides you from the Cult this long */
+	UPROPERTY(EditAnywhere, Category="Fusion|Bloodshade", meta=(Units="s"))
 	float UmbralCloakDuration = 2.5f;
 
-	/** Blood: HP drained from each enemy a Cleave hits */
-	UPROPERTY(EditAnywhere, Category="Fusion|Blood", meta=(ClampMin=0))
+	/** Bloodbloom: HP drained from each enemy a Cleave hits */
+	UPROPERTY(EditAnywhere, Category="Fusion|Bloodbloom", meta=(ClampMin=0))
 	float BloodDrainPerHit = 0.2f;
 
-	/** Blood: extra HP per enemy caught by the stage III finisher */
-	UPROPERTY(EditAnywhere, Category="Fusion|Blood", meta=(ClampMin=0))
+	/** Bloodbloom: extra HP per enemy caught by the stage III finisher */
+	UPROPERTY(EditAnywhere, Category="Fusion|Bloodbloom", meta=(ClampMin=0))
 	float BloodFinisherHealPerHit = 0.5f;
 
-	/** Blood: the price of recklessness, more damage taken */
-	UPROPERTY(EditAnywhere, Category="Fusion|Blood", meta=(ClampMin=1))
+	/** Bloodbloom: the price of recklessness, more damage taken */
+	UPROPERTY(EditAnywhere, Category="Fusion|Bloodbloom", meta=(ClampMin=1))
 	float BloodDamageTakenMultiplier = 1.2f;
 
 	/** How quickly the camera swings to keep the target framed */
